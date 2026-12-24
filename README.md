@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36813801/README.md)# beton69420's cool legacy iOS creations
-[Uploading README![beton69420's cool legacy ios creations](legacy-ios.png)
+<img width="2321" height="1080" alt="legacy-ios" src="https://github.com/user-attachments/assets/9d96aa0a-c2d8-40fa-a0d0-10c15c6198a8" />
 
 **i dont think ive ever been this happy to see 0% completed in a game lol**
 
@@ -60,6 +59,5 @@ i use codex by openai for the coding and arm conversions. i pick the versions, t
 p.s. if u make a video on any of these, plz credit [beton69420](https://github.com/beton69420) and link back to [this repo](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations) so other ppl can play too
 .md…]()
 
-<img width="2321" height="1080" alt="legacy-ios" src="https://github.com/user-attachments/assets/9d96aa0a-c2d8-40fa-a0d0-10c15c6198a8" />
 
 <img width="1536" height="1073" alt="asphalt-9" src="https://github.com/user-attachments/assets/e4349f1e-9eaa-4848-b329-f921e879ecf8" />
