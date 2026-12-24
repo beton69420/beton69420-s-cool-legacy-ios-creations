@@ -2,7 +2,7 @@
 
 <img width="2321" height="1080" alt="beton69420" src="https://github.com/user-attachments/assets/542db15e-6367-47ad-86ac-7e3aedc7bf3a" />
 
-beton69420's cool legacy ios creations
+
 i dont think ive ever been this happy to see 0% completed in a game lol
 
 right under that 0% in my garage theres a 1/1,405. thats my first flag in the og asphalt 9 from 2018. it took me god knows how many attempts just to get past error 2.
