@@ -58,6 +58,3 @@ i use codex by openai for the coding and arm conversions. i pick the versions, t
 
 p.s. if u make a video on any of these, plz credit [beton69420](https://github.com/beton69420) and link back to [this repo](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations) so other ppl can play too
 .md…]()
-
-
-<img width="1536" height="1073" alt="asphalt-9" src="https://github.com/user-attachments/assets/e4349f1e-9eaa-4848-b329-f921e879ecf8" />
