@@ -10,7 +10,7 @@ well now the tutorial works and **yall can actually play career mode offline!!**
 
 tested **asphalt 9 v1.0.1** on my ipad pro m2 running ipados 18.7.8.
 
-[watch the gameplay](https://youtu.be/9o1AlXk39pU) · [get beta 1.3](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-9-1.0.1) · [all releases](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases)
+[watch the gameplay](https://youtu.be/9o1AlXk39pU) · [get beta 1.4](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-9-1.0.1) · [all releases](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases)
 
 youll need ur own unencrypted v1.0.1 ipa for the installer. no online multiplayer tho
 
@@ -34,6 +34,10 @@ tap a game and scroll down to **assets** on its release page. all my restoration
 
 | game | what works |
 | --- | --- |
+| [fruit ninja + hd v1.9.6](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/fruit-ninja-1.9.6) | remember fruit ninja before 2.0? both versions run on arm64. grab the regular one for iphone or **hd** for ipad. [watch gameplay](https://youtu.be/3NZ67q1UT5I) |
+| [fast & furious 6 v4.1.1](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/ff6-v4.1.1) | back on arm64. i made **v2** closer to the og game. [heres the v1 trailer](https://youtu.be/WohtmGCUKtk) |
+| [asphalt 8 v1.0.0](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-8-v1.0.0) | **beta 1.2** runs on arm64 without jit, up to 120 fps. youll need ur own unencrypted v1.0.0 ipa. [watch gameplay](https://youtu.be/ihGzzahl9co) |
+| [angry birds epic v3.0.0](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/ab-epic-3.0.0) | **v1.2** brings back the tutorial controls and tackles freezes during battles. [watch gameplay](https://youtu.be/6OMUxfiqpok) |
 | [cars as fast as lightning v1.3.2](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/cfal-restoration-v1.3.2) | fixed the stuck download. tested on ipados 18.7.8, singleplayer only |
 | [asphalt 7 heat v1.8.1](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-7-1.8.1) | armv7 to native arm64, no jit. youll need the original v1.8.1 ipa. [heres gameplay](https://youtu.be/lGtmMWc8ous) |
 | [angry birds transformers v1.1.8](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/abt-1.8.1-arm64) | native arm64 and **12 missing files** restored. still has bugs tho |
@@ -46,7 +50,7 @@ tap a game and scroll down to **assets** on its release page. all my restoration
 
 i wanted infinite credits in asphalt 8 v1.0.0 but i also wanted to keep my og progress. so why not have 2 saves? one where u grind for ur cars and one where u can go crazy >:)
 
-[asphalt 8 ultra](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-8-v1.0.0-ultra) is **on hold** rn. no install yet.
+[asphalt 8 ultra](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-8-v1.0.0-ultra) is **on hold** rn. if u just wanna play the og game, [asphalt 8 v1.0.0](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations/releases/tag/asphalt-8-v1.0.0) is out now :)
 
 ## did it work on ur device?
 
@@ -57,4 +61,3 @@ i wanted infinite credits in asphalt 8 v1.0.0 but i also wanted to keep my og pr
 i use codex by openai for the coding and arm conversions. i pick the versions, test on my own devices and figure out what still needs fixing.
 
 p.s. if u make a video on any of these, plz credit [beton69420](https://github.com/beton69420) and link back to [this repo](https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations) so other ppl can play too
-.md…]()
