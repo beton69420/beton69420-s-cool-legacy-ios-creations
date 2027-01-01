@@ -33,13 +33,25 @@ jobs:
             fi
             gh release upload "$tag" "$file" -R "$GITHUB_REPOSITORY"
           }
-          upload_source 'ab-epic-3.0.0' 'AB-Epic-3.0.0-v1.6-Restoration-Source.zip' '06895c34c0bf3d046a01cd948a30b29b0a1b87d8d412234c5e6fe29186f66970'
-          upload_source 'ab-classic-1.0-and-hd-1.2.2' 'AngryBirds-Classic-1.0-and-HD-1.2.2-Restoration-Source.zip' '6288b7eafd67bc5b3c875d083fb49013f43ef380fb9ab2e9ea542b4eb7630ceb'
-          upload_source 'asphalt-7-1.8.1' 'Asphalt7-1.8.1-v1.1-Restoration-Source.zip' 'bcce5c59ac872c2e9a80e5f395c8cfd935c11954a1eecd49049e2606ebae8b2e'
-          upload_source 'asphalt-8-v1.0.0' 'Asphalt8-1.0.0-Beta1.3-Core-Source-Test4.zip' 'bb2f2fa5663ed51d3440aad30fa58610fc4606d4d093606ab79047c0cae35eb2'
-          upload_source 'asphalt-9-1.0.1' 'Asphalt9-1.0.1-Beta1.5-Installer-Source.zip' 'dec2cf3ba650a436bfe14659b045dd7d70bd11d5d19c6aa95c63e4920636e373'
-          upload_source 'ff6-v4.1.1' 'FF6-4.1.1-v2.1-Host-Source-Partial.zip' '10b5c99a0368c863c8ef3b5f82524a308cacdbc39360ad28aa1f7fb4cfa6e8c3'
-          upload_source 'flappy_bird_1.2' 'FlappyBird-1.2-R1-Restoration-Source.zip' '607390098ffff190ad525731b650a6e65736d1644c1c070cfc12e112cf3a9f67'
-          upload_source 'fruit-ninja-1.9.6' 'FruitNinja-and-HD-1.9.6-v1.1-Restoration-Source.zip' '066f9f7ec215d9270cce3a527f4a8091fffd8af77f77e60b34d390d8f287b39a'
-          upload_source 'talking-tom-1.0-and-1.1' 'Talking-Tom-1.0-iPhone-Restoration-Source.zip' '736867efbe6b68c84bffef43a93cbf5db22881823fb6e1df0889b38f378dc92e'
-          upload_source 'talking-tom-1.0-and-1.1' 'Talking-Tom-iPad-1.1-Restoration-Source.zip' '0a100384b2b447e9a6013bb6c8ea42e4dd9aa5740760d5e7403f74f83ebb04b9'
+          # Keep the asset ID and put the source below its IPA downloads.
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/fruit-ninja-1.9.6" --jq '.assets[] | select(.name == "FruitNinja-and-HD-1.9.6-v1.1-Restoration-Source.zip" and .digest == "sha256:066f9f7ec215d9270cce3a527f4a8091fffd8af77f77e60b34d390d8f287b39a") | .id')
+          if [[ "$id" =~ ^[0-9]+$ ]]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name='Source-FruitNinja-and-HD-1.9.6-v1.1.zip' --jq '.name'
+          else
+            gh api "repos/$GITHUB_REPOSITORY/releases/tags/fruit-ninja-1.9.6" --jq '.assets[] | select(.name == "Source-FruitNinja-and-HD-1.9.6-v1.1.zip" and .digest == "sha256:066f9f7ec215d9270cce3a527f4a8091fffd8af77f77e60b34d390d8f287b39a") | .name' | grep -Fx 'Source-FruitNinja-and-HD-1.9.6-v1.1.zip'
+          fi
+          # Keep the asset ID and put the source below its IPA downloads.
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/ab-epic-3.0.0" --jq '.assets[] | select(.name == "AB-Epic-3.0.0-v1.6-Restoration-Source.zip" and .digest == "sha256:06895c34c0bf3d046a01cd948a30b29b0a1b87d8d412234c5e6fe29186f66970") | .id')
+          if [[ "$id" =~ ^[0-9]+$ ]]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name='Source-AB-Epic-3.0.0-v1.6.zip' --jq '.name'
+          else
+            gh api "repos/$GITHUB_REPOSITORY/releases/tags/ab-epic-3.0.0" --jq '.assets[] | select(.name == "Source-AB-Epic-3.0.0-v1.6.zip" and .digest == "sha256:06895c34c0bf3d046a01cd948a30b29b0a1b87d8d412234c5e6fe29186f66970") | .name' | grep -Fx 'Source-AB-Epic-3.0.0-v1.6.zip'
+          fi
+          # Keep the asset ID and put the source below its IPA downloads.
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/ff6-v4.1.1" --jq '.assets[] | select(.name == "FF6-4.1.1-v2.1-Host-Source-Partial.zip" and .digest == "sha256:10b5c99a0368c863c8ef3b5f82524a308cacdbc39360ad28aa1f7fb4cfa6e8c3") | .id')
+          if [[ "$id" =~ ^[0-9]+$ ]]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/assets/$id" -f name='Source-FF6-4.1.1-v2.1-Host-Partial.zip' --jq '.name'
+          else
+            gh api "repos/$GITHUB_REPOSITORY/releases/tags/ff6-v4.1.1" --jq '.assets[] | select(.name == "Source-FF6-4.1.1-v2.1-Host-Partial.zip" and .digest == "sha256:10b5c99a0368c863c8ef3b5f82524a308cacdbc39360ad28aa1f7fb4cfa6e8c3") | .name' | grep -Fx 'Source-FF6-4.1.1-v2.1-Host-Partial.zip'
+          fi
+          upload_source 'abt-1.8.1-arm64' 'AngryBirdsTransformers-1.1.8-R5-Restoration-Source.zip' '8b924811044962ba0de78af9256bdf0a1e7c1df3a1f866aaf409d5fadecc08e2'
