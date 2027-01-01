@@ -1,4 +1,4 @@
-<img width="2321" height="1080" alt="legacy-ios" src="https://github.com/user-attachments/assets/9d96aa0a-c2d8-40fa-a0d0-10c15c6198a8" />
+<img width="2321" height="1080" alt="brt" src="https://github.com/user-attachments/assets/57c0e0b9-c92d-4b62-a4fe-993c5c78cba1" />
 
 **i dont think ive ever been this happy to see 0% completed in a game lol**
 
