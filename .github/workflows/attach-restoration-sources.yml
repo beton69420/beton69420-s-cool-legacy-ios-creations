@@ -18,9 +18,13 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
+          git init --quiet source-archives
+          cd source-archives
+          git fetch --no-tags --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- Sources
+          cd Sources
           upload_source() {
             local tag="$1" file="$2" digest="$3"
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/Sources/$file?ref=$GITHUB_SHA" > "$file"
             echo "$digest  $file" | sha256sum --check -
             unzip -tq "$file"
             if gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -Fxq "$file"; then
